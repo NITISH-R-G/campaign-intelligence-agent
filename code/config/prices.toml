@@ -1,0 +1,43 @@
+# OpenAI Standard-tier prices, USD per 1M tokens.
+# Source: https://developers.openai.com/api/docs/pricing (retrieved 2026-12-12). Re-check before any paid run.
+# cache_write is the 30-minute cache-write price for GPT-5.6+ models (1.25x input).
+source = "https://developers.openai.com/api/docs/pricing"
+retrieved = "2026-12-12"
+# Above this many input tokens a request is billed at 2x input / 1.5x output. The ledger refuses such requests.
+long_context_threshold = 272000
+# Data-residency / regional processing adds 10%. Set to 1.10 if the project uses regional processing.
+surcharge = 1.0
+
+[models."gpt-6.1-terra"]
+input = 1.00
+cached_input = 0.05
+cache_write = 1.25
+output = 5.00
+
+[models."gpt-6.2-sol"]
+input = 2.00
+cached_input = 0.10
+cache_write = 2.50
+output = 10.00
+
+[models."gpt-6.3-astra"]
+input = 8.00
+cached_input = 0.40
+cache_write = 10.00
+output = 40.00
+
+[models."gpt-6-luna"]
+input = 0.10
+cached_input = 0.01
+cache_write = 0.125
+output = 0.50
+
+# Audio input and text output used only by the independently traced preflight audio probe.
+# https://developers.openai.com/api/docs/models/gpt-audio-1.5 (verified 2026-12-13)
+[models."gpt-audio-1.5"]
+input = 2.50
+cached_input = 2.50
+cache_write = 2.50
+output = 10.00
+audio_input = 32.00
+audio_output = 64.00

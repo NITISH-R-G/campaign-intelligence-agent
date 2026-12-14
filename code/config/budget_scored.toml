@@ -1,0 +1,63 @@
+# Spending plan for the whole competition: $100 of OpenAI credit in total, no further paid spending.
+# Envelopes start UNAUTHORIZED. A call can only be reserved against an envelope that the user has
+# authorized in chat and that was then marked with `python -m costguard authorize <name> --note "..."`.
+# Planning allocations below are not authorization.
+
+global_cap_usd = 100.0
+# Kept back from the global cap for estimation error and for any usage outside this ledger.
+safety_margin_usd = 2.0
+# Largest input a single request may carry (far below the long-context threshold).
+max_input_tokens = 60000
+
+[envelopes.benchmark]
+limit_usd = 5.0
+purpose = "Initial Sol vs Terra benchmark on 12 representative sample cases"
+
+[envelopes.development]
+limit_usd = 10.0
+purpose = "Development, asset observations and evaluator testing"
+
+[envelopes.full_run]
+limit_usd = 60.0
+purpose = "Final 500-case scored run including the evaluator"
+
+[envelopes.corrections]
+limit_usd = 2.0   # user's cap for Stage 1 validation (authorized 2026-12-13); was a 15.0 planning allocation
+purpose = "Stage 1 validation of the v3 corrections"
+
+[envelopes.capability_validation]
+limit_usd = 4.0
+purpose = "User-authorized targeted capability validation, 24 development cases, two independent runs"
+
+[envelopes.reserve]
+limit_usd = 10.0
+purpose = "Emergency reserve"
+
+# Per-case limits applied inside every envelope.
+[per_case]
+max_calls = 30           # all roles together: agent 6 (+2 truncation retries), repair 2 rounds x 3 turns (+2), escalation 3 (+1), critic 4, assets, evaluator 2
+max_calls_by_role = { agent = 8, critic = 4, repair = 8, escalation = 4, asset = 4, benchmark = 6, evaluator = 2 }
+max_attempts_per_step = 2   # a retry is a new reservation; this caps retries of one logical step
+max_usd = 0.60
+
+# Output-token caps by role (reasoning tokens count against these).
+[max_output_tokens]
+agent = 4000        # v2 cut 75 voluntary submit_plan turns off at 2000 (audit of scored-v2-20261213)
+agent_final = 8000  # one retry of a turn cut off by max_output_tokens
+critic = 2500       # the critic now quotes the evidence behind each contradiction
+repair = 8000
+escalation = 8000
+asset = 2400        # one v2 observation was cut off at 1200
+evaluator = 2500   # the semantic judge retries once with a larger reply budget when its JSON is cut off
+
+# Money held back for cases not yet finished, so the run can always finish generation AND evaluation
+# of every remaining case. keep_back = remaining_generation_cases * generation + remaining_evaluations * evaluation.
+[reserve_per_case]
+generation = 0.05
+evaluation = 0.022
+
+# Scored generation plus its evaluation. Keep-back uses measured per-case averages of this solver on difficult
+# development cases (generation about $0.046, live judge about $0.022). Needs its own explicit authorization.
+[envelopes.stage2_scored]
+limit_usd = 45.0
+purpose = "Scored 500-case generation and evaluation"

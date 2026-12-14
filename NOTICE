@@ -1,0 +1,15 @@
+Campaign Intelligence Agent
+Copyright 2026 Nitish R G
+SPDX-License-Identifier: Apache-2.0
+
+The license applies to the contributor-owned material included in this repository.
+HackerRank Orchestrate and its December 2026 challenge are credited to
+Interviewstreet, Inc. dba HackerRank. This project is independently maintained.
+The official problem, benchmark data, media and evaluation targets are obtained
+from the upstream source under the terms applicable to those materials.
+
+Upstream challenge: https://github.com/interviewstreet/hackerrank-orchestrate-december26/tree/44cc3a7d4938176de59dc28420d9ce95839f380a
+
+OpenAI SDK, Pillow, imageio-ffmpeg, PyAV, faster-whisper, Lingua, SciPy,
+MediaPipe, FFmpeg, Tesseract and optional model checkpoints retain their
+respective licenses. They are obtained separately. See the public provenance guide.

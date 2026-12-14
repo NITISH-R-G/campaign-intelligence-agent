@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, cite this release."
+title: "Campaign Intelligence Agent"
+type: software
+authors:
+  - given-names: "Nitish"
+    family-names: "R G"
+version: 1.0.0
+date-released: 2026-12-15
+license: Apache-2.0
+repository-code: "https://github.com/NITISH-R-G/campaign-intelligence-agent"
+keywords: [AI agent, campaign analytics, constrained optimization, multimodal AI, agent evaluation]

@@ -1,0 +1,15 @@
+/dataset/
+/output.csv
+/.venv/
+/code/runs/
+/code/traces/
+/code/evaluation/synthetic/data/
+/code/evaluation/heldout/data/
+.env
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/
+*.sqlite
+*.jsonl
+*.zip
