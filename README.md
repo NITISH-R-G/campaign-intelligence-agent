@@ -12,10 +12,10 @@
 
 <p>
   <a href="docs/assets/evidence/hackerrank-orchestrate-december26.gif"><img src="docs/assets/evidence/hackerrank-orchestrate-december26.gif" width="440" alt="Animated HackerRank Orchestrate December 2026 certificate for Nitish R.G., showing final rank 7 out of 4,459 participants"></a>
-  <a href="docs/assets/evidence/final-leaderboard.png"><img src="docs/assets/evidence/final-leaderboard.png" width="154" alt="Final HackerRank leaderboard screenshot with a red callout marking Nitish R.G.’s seventh-place result and its score breakdown"></a>
+  <a href="docs/assets/evidence/final-leaderboard.png"><img src="docs/assets/evidence/final-leaderboard-highlight.png" width="154" alt="Final HackerRank leaderboard screenshot with a red callout marking Nitish R.G.’s seventh-place result and its score breakdown"></a>
 </p>
 
-The certificate displays **4,459 participants**. The leaderboard displays **4,448 entries**. Open either image to see the original.
+The certificate displays **4,459 participants**. The leaderboard displays **4,448 entries**. Open the certificate to view its original GIF or the leaderboard preview to view the full desktop capture. [Original annotated capture](docs/assets/evidence/final-leaderboard-highlight.png).
 
 [Official final leaderboard](https://www.hackerrank.com/contests/hackerrank-orchestrate-december26/challenges/are-the-campaigns-working/leaderboard) · [Achievement and score breakdown](docs/competition/achievement.md)
 

@@ -36,6 +36,6 @@ Each asset has an accessible title, SVG description, responsive viewBox and a co
 ## Official achievement evidence
 
 - [Animated HackerRank certificate](evidence/hackerrank-orchestrate-december26.gif). Original 720 × 490 GIF with 48 frames and continuous looping.
-- [Final leaderboard screenshot](evidence/final-leaderboard.png). Original 160 × 302 PNG as supplied, including the existing rank callout. See the [official leaderboard](https://www.hackerrank.com/contests/hackerrank-orchestrate-december26/challenges/are-the-campaigns-working/leaderboard) for the readable score table.
+- [Full desktop leaderboard screenshot](evidence/final-leaderboard.png) and [annotated leaderboard screenshot](evidence/final-leaderboard-highlight.png). Both are the supplied PNGs. The annotated capture is the gallery preview and opens the full desktop capture. See the [official leaderboard](https://www.hackerrank.com/contests/hackerrank-orchestrate-december26/challenges/are-the-campaigns-working/leaderboard) for the readable score table.
 
-Both files are preserved byte for byte. The certificate and leaderboard imagery retain their original attribution and are outside the repository’s Apache-2.0 license for contributor-owned work.
+All three files are preserved byte for byte. The certificate and leaderboard imagery retain their original attribution and are outside the repository’s Apache-2.0 license for contributor-owned work.
