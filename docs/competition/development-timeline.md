@@ -1,6 +1,6 @@
 # Development timeline
 
-![From foundational baselines through release and the December leaderboard snapshot.](../assets/timeline.svg)
+![From foundational baselines through the December 15 final results.](../assets/timeline.svg)
 
 | Phase | Work |
 |---|---|
@@ -9,6 +9,6 @@
 | Tool-first verification | Exercise language, crop, served-video, cohort, booking and test-timing counterfactuals. Run the 24-case set twice. |
 | December 13 selected run | Generate 500 cases under the selected freeze and independently evaluate each output. |
 | December 13 release audit | Rebuild 500 outputs from runtime traces, adjudicate 87 disagreements and preserve the original source and outputs. |
-| December 15 public release | Curate engineering documentation and verify the public #7 leaderboard snapshot. |
+| December 15 public release | Publish the engineering documentation. HackerRank announces World Rank #7, Gold and 84.9/100. [Final results](achievement.md) |
 
 HackerRank framed the edition as a 24-hour challenge. [Official event](https://www.hackerrank.com/hackerrank-orchestrate-december26)

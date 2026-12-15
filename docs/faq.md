@@ -1,5 +1,7 @@
 # Frequently asked questions
 
+**How did it place in HackerRank Orchestrate?** World Rank #7, Gold Medal, Top 1%, with an official score of 84.9/100 in December 2026. The internal semantic PASS rate was 83.2% (416/500). [Final results and category scores](competition/achievement.md)
+
 **What does the agent do?** It investigates campaign records and ad media and recommends how to allocate or hold a remaining budget under explicit outcome and safety constraints.
 
 **How does it make decisions?** The model selects tools and proposes a plan. Local code verifies constraints and performs calculations. A reviewer can request revisions. [Architecture](architecture/system-design.md)

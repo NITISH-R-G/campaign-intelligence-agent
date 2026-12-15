@@ -25,6 +25,10 @@ Selected run **scored-final-20261213**, selected freeze **freeze-20261213T093307
 | Compliance inventory | 96 checks across the original requirements | 37 verified, 42 partial, 9 defective, 1 unavailable, 7 not applicable |
 | Scored OCR | 43 local observations, including 25 regions and 18 language checks | English trained data; no API charges |
 
+## Official competition result
+
+HackerRank awarded **World Rank #7 · Gold Medal · Top 1%** and **84.9/100** across four categories on December 15, 2026. The official total and the project’s internal **83.2% semantic PASS rate (416/500)** measure different outcomes. [Official scoring breakdown](../competition/achievement.md)
+
 ## Original verdicts and comparison
 
 ![Selected run and v2 deterministic and semantic verdict counts.](../assets/version-comparison.svg)

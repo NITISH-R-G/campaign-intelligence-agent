@@ -1,9 +1,14 @@
 # Campaign Intelligence Agent
 
 ![Campaign Intelligence Agent, an evidence-driven multimodal AI agent for marketing decisions.](docs/assets/hero.svg)
-![#7 on the HackerRank Orchestrate December 2026 leaderboard, live snapshot.](docs/assets/achievement.svg)
+**World Rank #7 · Gold Medal · Top 1%** in **HackerRank Orchestrate December 2026**. HackerRank announced the final results on December 15, 2026.
 
-**#7 on the HackerRank Orchestrate December 2026 leaderboard.** The public page showed 4,587 entries and live evaluation when checked December 15, 2026. Challenge **Are the Campaigns Working?** · 24-hour edition. [Official leaderboard](https://www.hackerrank.com/contests/hackerrank-orchestrate-december26/challenges/are-the-campaigns-working/leaderboard) · [Achievement record](docs/competition/achievement.md)
+![HackerRank Orchestrate December 2026. World Rank 7, Gold Medal, Top 1%, and official final score of 84.9 out of 100.](docs/assets/achievement.svg)
+![Competition score breakdown. Code quality 26.1 of 30, agent output 24.3 of 30, AI interview 25.5 of 30, and chat transcript 9 of 10.](docs/assets/achievement-scores.svg)
+
+**84.9/100 official score.** Code quality 26.1/30 · Agent output 24.3/30 · AI interview 25.5/30 · Chat transcript 9/10.
+
+[Official final leaderboard](https://www.hackerrank.com/contests/hackerrank-orchestrate-december26/challenges/are-the-campaigns-working/leaderboard) · [Achievement and score breakdown](docs/competition/achievement.md)
 
 An evidence-driven multimodal AI agent for campaign analysis, experiment evaluation and constrained budget allocation. It uses LLM tool calling to decide what evidence to inspect, Python and SQLite to compute and verify the results, and a separate evaluator to check the resulting plans. The implementation is the unchanged December competition entry.
 
@@ -76,7 +81,7 @@ The [tool reference](docs/reference/tools.md) covers 17 investigation tools and 
 
 ![Internal semantic verdict distribution. PASS 416, FAIL 49, PARTIAL 12, UNKNOWN 23.](docs/assets/verdicts.svg)
 
-- **500/500** rows passed deterministic checks. **416/500** received internal semantic PASS. HackerRank’s official scoring is separate.
+- **500/500** rows passed deterministic checks. **416/500 (83.2%)** received internal semantic PASS. HackerRank’s official result was **84.9/100** across four competition categories.
 - **103** checkout regression tests passed. The extracted package passed **102** portable tests and processed all **37** scripted sample requests.
 - **180/180** malformed calls returned controlled errors. Deterministic grading caught **4/8** selected adversarial answer mutations.
 - The earlier strict targeted trials passed **21/24** on the first attempt, **23/24** within two attempts and **21/24** on both attempts.

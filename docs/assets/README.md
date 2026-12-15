@@ -6,7 +6,8 @@ Each asset has an accessible title, SVG description, responsive viewBox and a co
 
 | Asset | Text alternative |
 | --- | --- |
-| [achievement](achievement.svg) | Nitish R.G. appeared at #7 on the official live leaderboard on December 15, which showed 4,587 entries. |
+| [achievement](achievement.svg) | World Rank #7, Gold Medal, Top 1%, and official 84.9/100. Results announced December 15, 2026. |
+| [achievement-scores](achievement-scores.svg) | Code quality 26.1/30, agent output 24.3/30, AI interview 25.5/30, chat transcript 9/10. |
 | [architecture](architecture.svg) | Request and policy: Campaign, budget, objective and cutoff · Evidence packet: SQLite records, brief and scoped media · Autonomous agent: Responses API selects tools and submits plan · Local computation: Metrics, eligibility and constrained spend · Review and checkpoint: Critic, repair and selected candidate · Independent evaluation: SQL replay, trajectory and semantic verdict |
 | [cost](cost.svg) | Generation: $16.20  · Evaluation: $8.45  · Combined: $24.65  |
 | [dashboard](dashboard.svg) | 500 plans, 17 investigation tools, 416 semantic passes and $24.65 total API cost. |
@@ -18,11 +19,11 @@ Each asset has an accessible title, SVG description, responsive viewBox and a co
 | [limitations](limitations.svg) | Creative authorization: Modelled fit can miss a signed conflict · Financial authority: Check historical and future terms separately · Evaluator calibration: Independent labels for objective controls · Operational checks: Verify cache provenance and trace completeness |
 | [multimodal](multimodal.svg) | Read copy and CTA: Independent text and audience language · Decode media: Gallery order, frames and bounded audio · Inspect a region: Original pixels, OCR and crop geometry · Resolve delivered view: Signed placement and exact playback window |
 | [optimization](optimization.svg) | Candidate options: Actual quote, fixed blocks and scope · Balanced constraints: Budget, eligibility, caps and exclusivity · Projected results: Whole qualifying outcomes and economics · Choose a feasible plan: Compare market and portfolio limits |
-| [rank-badge](rank-badge.svg) | HackerRank Orchestrate December 2026. Verified live snapshot. |
+| [rank-badge](rank-badge.svg) | HackerRank Orchestrate December 2026. Final World Rank #7, Gold, Top 1%. |
 | [reliability](reliability.svg) | 103 / 102 unit tests: Checkout and portable suites · 37 scripted samples: Offline harness exercises · 180 malformed calls: Controlled errors on every probe · 4 of 8 mutations: Detected by deterministic checks |
 | [reviewer](reviewer.svg) | Verify proposal: Deterministic checks flag structural issues · Review evidence: Critic distinguishes backed and advisory · Bounded repair: Gather more evidence or escalate once · Choose a supported plan: Deficiencies, advisory notes and recency |
 | [temporal](temporal.svg) | Visibility: Report must exist by the evidence cutoff · Revision: Use the relevant visible authoritative record · Effectivity: Permission must cover the planned action · Applicability: Future quotes do not establish past value |
-| [timeline](timeline.svg) | Contract and baseline: Profile data, source joins and budget guard · Diagnostics: Compare models and target failure families · December 13 scored run: Freeze source, generate 500 and evaluate · December 15 public entry: Verify live ranking · publish aggregate evidence |
+| [timeline](timeline.svg) | Contract and baseline: Profile data, source joins and budget guard · Diagnostics: Compare models and target failure families · December 13 scored run: Freeze source, generate 500 and evaluate · December 15 final results: World Rank #7, Gold, 84.9/100 |
 | [tokens](tokens.svg) | Input: 26.88M  · Cached input: 13.73M  · Output: 1.50M  |
 | [tool-frequency](tool-frequency.svg) | inspect_creative: 746  · get_records: 586  · compute_cell_metrics: 542  · allocate: 483  · resolve_placement_authority: 257  · project_booking: 133  · compare_peer_context: 101  · analyze_comparison: 96  · inspect_video_segments: 48  · bound_unresolved_secondary: 39  · inspect_image_region: 30  · inspect_audio: 29  · optimize_bookings: 23  · test_feasibility: 16  · inspect_language: 15  · test_inventory: 10  · forecast_cell: 1  |
 | [tool-selection](tool-selection.svg) | Evidence: Records, placement, media and language · Measurement: Cells, comparisons, forecasts and bounds · Decisions: Bookings, allocations and experiment fit · Submission: Structured proposal for local verification |
@@ -30,4 +31,4 @@ Each asset has an accessible title, SVG description, responsive viewBox and a co
 | [verdicts](verdicts.svg) | PASS: 416  · FAIL: 49  · PARTIAL: 12  · UNKNOWN: 23  |
 | [version-comparison](version-comparison.svg) | v2 deterministic PASS: 493  · Final deterministic PASS: 500  · v2 original semantic PASS: 427  · Final original semantic PASS: 416  |
 
-[Social preview PNG](social-preview.png). The artwork identifies Campaign Intelligence Agent and the observed #7 December leaderboard placement, with 500 plans and 17 tools.
+[Social preview PNG](social-preview.png). The artwork identifies Campaign Intelligence Agent and the final December World Rank #7, Gold Medal, Top 1%, and official score of 84.9/100.
