@@ -12,7 +12,14 @@ Nitish R.G. earned **World Rank #7**, a **Gold Medal**, and the **Top 1%** recog
 | Chat transcript | 9 / 10 |
 | **Final score** | **84.9 / 100** |
 
-The HackerRank certificate states **4,459 participants**. The final leaderboard displays **4,448 entries**. These counts are reported as displayed by each source.
+## Official evidence
+
+<p>
+  <a href="../assets/evidence/hackerrank-orchestrate-december26.gif"><img src="../assets/evidence/hackerrank-orchestrate-december26.gif" width="440" alt="Animated HackerRank Orchestrate December 2026 certificate for Nitish R.G., showing final rank 7 out of 4,459 participants"></a>
+  <a href="../assets/evidence/final-leaderboard.png"><img src="../assets/evidence/final-leaderboard.png" width="154" alt="Final HackerRank leaderboard screenshot with a red callout marking Nitish R.G.’s seventh-place result and its score breakdown"></a>
+</p>
+
+The certificate displays **4,459 participants**. The leaderboard displays **4,448 entries**. Open either image to see the original.
 
 The competition score combines the four categories above. The project’s separate internal semantic evaluation had **416 PASS verdicts among 500 cases (83.2%)**. [Engineering benchmark](../evaluation/benchmark-results.md)
 

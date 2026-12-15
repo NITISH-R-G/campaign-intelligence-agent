@@ -8,6 +8,15 @@
 
 **84.9/100 official score.** Code quality 26.1/30 · Agent output 24.3/30 · AI interview 25.5/30 · Chat transcript 9/10.
 
+### Official evidence
+
+<p>
+  <a href="docs/assets/evidence/hackerrank-orchestrate-december26.gif"><img src="docs/assets/evidence/hackerrank-orchestrate-december26.gif" width="440" alt="Animated HackerRank Orchestrate December 2026 certificate for Nitish R.G., showing final rank 7 out of 4,459 participants"></a>
+  <a href="docs/assets/evidence/final-leaderboard.png"><img src="docs/assets/evidence/final-leaderboard.png" width="154" alt="Final HackerRank leaderboard screenshot with a red callout marking Nitish R.G.’s seventh-place result and its score breakdown"></a>
+</p>
+
+The certificate displays **4,459 participants**. The leaderboard displays **4,448 entries**. Open either image to see the original.
+
 [Official final leaderboard](https://www.hackerrank.com/contests/hackerrank-orchestrate-december26/challenges/are-the-campaigns-working/leaderboard) · [Achievement and score breakdown](docs/competition/achievement.md)
 
 An evidence-driven multimodal AI agent for campaign analysis, experiment evaluation and constrained budget allocation. It uses LLM tool calling to decide what evidence to inspect, Python and SQLite to compute and verify the results, and a separate evaluator to check the resulting plans. The implementation is the unchanged December competition entry.

@@ -8,6 +8,7 @@ Selected implementation **freeze-20261213T093307Z**, selected run **scored-final
 | Pinned scored environment | Copy of archived requirements manifest | Dependencies are installed separately. |
 | New documentation, diagrams, templates | Included under Apache-2.0 | Contributor-created public release layer. |
 | Official requests, sample outputs, eight databases, briefs, media, copied problem and starter docs | Excluded | No upstream redistribution license was located. Obtain material from official upstream under applicable terms. |
+| Official achievement evidence | Included as supplied | The certificate GIF and leaderboard screenshot retain original attribution. [Evidence assets](../assets/README.md#official-achievement-evidence) |
 | Generated answers, per-case judge payloads, archived evaluation files and runtime traces | Kept private | May reproduce organizer content, campaign text, evidence records and answer details. The release publishes measured aggregates and limited case references. |
 | Cost ledger, native coding sessions, private screenshots, interviews and logs | Kept private | Account and development privacy. |
 | Offline alternative implementation and historic artifacts | Kept private | Public code stays tied to the selected scored snapshot. |

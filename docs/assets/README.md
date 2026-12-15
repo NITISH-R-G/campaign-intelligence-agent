@@ -32,3 +32,10 @@ Each asset has an accessible title, SVG description, responsive viewBox and a co
 | [version-comparison](version-comparison.svg) | v2 deterministic PASS: 493  · Final deterministic PASS: 500  · v2 original semantic PASS: 427  · Final original semantic PASS: 416  |
 
 [Social preview PNG](social-preview.png). The artwork identifies Campaign Intelligence Agent and the final December World Rank #7, Gold Medal, Top 1%, and official score of 84.9/100.
+
+## Official achievement evidence
+
+- [Animated HackerRank certificate](evidence/hackerrank-orchestrate-december26.gif). Original 720 × 490 GIF with 48 frames and continuous looping.
+- [Final leaderboard screenshot](evidence/final-leaderboard.png). Original 160 × 302 PNG as supplied, including the existing rank callout. See the [official leaderboard](https://www.hackerrank.com/contests/hackerrank-orchestrate-december26/challenges/are-the-campaigns-working/leaderboard) for the readable score table.
+
+Both files are preserved byte for byte. The certificate and leaderboard imagery retain their original attribution and are outside the repository’s Apache-2.0 license for contributor-owned work.
